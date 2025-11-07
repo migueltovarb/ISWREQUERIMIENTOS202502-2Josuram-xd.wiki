@@ -13,11 +13,11 @@ Toda la documentación está organizada de manera estructurada siguiendo las fas
 
 | **Numero** | **Contenido** |
 |---------------|----------------|
-| **1. Introducción** | Propósito, alcance y convenciones del documento |
-| **2. Descripción General** | Perspectiva del producto, funciones, tipos de usuario y entorno operativo |
-| **3. Requerimientos de Interfaces** | Interfaz de usuario, hardware, software y comunicaciones |
-| **4. Características del Sistema** | Módulos y todas las Historias de Usuario |
-| **5. Requisitos No Funcionales** | ... |
+| **[1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/1.-Introducci%C3%B3n)** | Propósito, alcance y convenciones del documento |
+| **[2. Descripción general](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/2.-Descripci%C3%B3n-general)** | Perspectiva del producto, funciones, tipos de usuario y entorno operativo |
+| **[3. Requerimientos de interfaces externas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/3.-Requerimientos-de-interfaces-externas)** | Interfaz de usuario, hardware, software y comunicaciones |
+| **[4. Características del sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/4.-Caracter%C3%ADsticas-del-sistema)** | Módulos y todas las Historias de Usuario |
+| **[5. Requerimientos no funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/5.-Requerimientos-no-funcionales)** | ... |
 ### Resumen del sistema  
 El **Sistema de Gestión de Estudiantes y Notas (SGEN)** es una aplicación web desarrollada en **Python, Django y SQLite** que facilita el manejo integral de información académica.  
 Permite a los profesores registrar calificaciones, a los estudiantes consultar sus notas y a los administradores generar reportes y análisis globales de desempeño.  
