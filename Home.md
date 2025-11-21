@@ -17,7 +17,7 @@ Toda la documentación está organizada de manera estructurada siguiendo las fas
 | **[2. Descripción general](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/2.-Descripci%C3%B3n-general)** | Perspectiva del producto, funciones, tipos de usuario y entorno operativo |
 | **[3. Requerimientos de interfaces externas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/3.-Requerimientos-de-interfaces-externas)** | Interfaz de usuario, hardware, software y comunicaciones |
 | **[4. Características del sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/4.-Caracter%C3%ADsticas-del-sistema)** | Módulos y todas las Historias de Usuario |
-| **[5. Requerimientos no funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/5.-Requerimientos-no-funcionales)** | aun no hay :D |
+| **[5. Requerimientos no funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Josuram-xd/wiki/5.-Requerimientos-no-funcionales)** | Objetivos, restricciones y escenarios de calidad del sistema |
 ### Resumen del sistema  
 El **Sistema de Gestión de Estudiantes y Notas (SGEN)** es una aplicación web desarrollada en **Python, Django y SQLite** que facilita el manejo integral de información académica.  
 Permite a los profesores registrar calificaciones, a los estudiantes consultar sus notas y a los administradores generar reportes y análisis globales de desempeño.  
